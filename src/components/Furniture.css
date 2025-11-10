@@ -1,0 +1,97 @@
+.App {
+  max-width: 1300px;
+  margin: 40px auto;
+  padding: 0 20px 40px;
+  font-family: 'Arial, sans-serif';
+  background-color: #fff;
+  color: #222;
+}
+
+/* Features container */
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 30px;
+  font-size: 14px;
+  color: #444;
+}
+
+.feature-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.feature-icon {
+  font-size: 18px;
+}
+
+/* Carousel main container */
+.carousel {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+/* Left/Right navigation buttons */
+.nav-button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0, 0, 0, 0.3);
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  cursor: pointer;
+  user-select: none;
+  font-size: 20px;
+  transition: background-color 0.3s ease;
+  z-index: 10;
+}
+
+.nav-button:hover {
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+.nav-button:first-of-type {
+  left: 10px;
+}
+
+.nav-button:last-of-type {
+  right: 10px;
+}
+
+/* Visible items container */
+.items-wrapper {
+  display: flex;
+  gap: 15px;
+  flex-grow: 1;
+}
+
+/* Image gallery item */
+.gallery-item {
+  position: relative;
+  flex: 0 0 auto;
+  width: 227px;
+  height: 320px;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.1));
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 12px;
+  display: block;
+}

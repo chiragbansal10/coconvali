@@ -1,0 +1,2 @@
+- [x] Update Furniture.js to add carousel functionality with prev/next buttons, showing 5 images at a time
+- [x] Update Furniture.css to style the carousel similar to OurWorlds.css
